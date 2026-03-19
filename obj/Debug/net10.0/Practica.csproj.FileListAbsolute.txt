@@ -1,0 +1,14 @@
+C:\Users\domin\OneDrive\Desktop\Practica\bin\Debug\net10.0\Practica.exe
+C:\Users\domin\OneDrive\Desktop\Practica\bin\Debug\net10.0\Practica.deps.json
+C:\Users\domin\OneDrive\Desktop\Practica\bin\Debug\net10.0\Practica.runtimeconfig.json
+C:\Users\domin\OneDrive\Desktop\Practica\bin\Debug\net10.0\Practica.dll
+C:\Users\domin\OneDrive\Desktop\Practica\bin\Debug\net10.0\Practica.pdb
+C:\Users\domin\OneDrive\Desktop\Practica\obj\Debug\net10.0\Practica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\domin\OneDrive\Desktop\Practica\obj\Debug\net10.0\Practica.AssemblyInfoInputs.cache
+C:\Users\domin\OneDrive\Desktop\Practica\obj\Debug\net10.0\Practica.AssemblyInfo.cs
+C:\Users\domin\OneDrive\Desktop\Practica\obj\Debug\net10.0\Practica.csproj.CoreCompileInputs.cache
+C:\Users\domin\OneDrive\Desktop\Practica\obj\Debug\net10.0\Practica.dll
+C:\Users\domin\OneDrive\Desktop\Practica\obj\Debug\net10.0\refint\Practica.dll
+C:\Users\domin\OneDrive\Desktop\Practica\obj\Debug\net10.0\Practica.pdb
+C:\Users\domin\OneDrive\Desktop\Practica\obj\Debug\net10.0\Practica.genruntimeconfig.cache
+C:\Users\domin\OneDrive\Desktop\Practica\obj\Debug\net10.0\ref\Practica.dll
